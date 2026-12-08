@@ -13,7 +13,7 @@ The Generalized Sequential Pattern (GSP) algorithm is a data mining technique us
 <p align="justify">
 GSP finds application in various domains such as market basket analysis, web usage mining, bioinformatics, and more. For instance, in retail, GSP can identify common purchasing patterns, helping businesses understand customer behavior for targeted marketing or inventory management.
 </p>
-
+  
 ### Procedure:
 <p align="justify">
 1. From collections import defaultdict, from itertools import combinations: Imports necessary libraries/modules. defaultdict is
